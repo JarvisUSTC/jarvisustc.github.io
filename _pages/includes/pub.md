@@ -4,16 +4,16 @@
 
 ## 🤖 LLMs & MLLMs
 
-- **[Submitted to ICLR 2026]** [Harnessing Uncertainty: Entropy-Modulated Policy Gradients for Long-Horizon LLM Agents](https://arxiv.org/abs/2509.09265) <br>
+- **[ICML 2026]** [Harnessing Uncertainty: Entropy-Modulated Policy Gradients for Long-Horizon LLM Agents](https://arxiv.org/abs/2509.09265) <br>
   <strong>Jiawei Wang</strong>, Jiacai Liu, Yuqian Fu, Yingru Li, Xintao Wang, Yuan Lin, Yu Yue, Lin Zhang, Yang Wang$^✉️$, Ke Wang$^✉️$ <br>
   [![](https://img.shields.io/badge/Project-Page-blue)](https://empgseed-seed.github.io/)
-- **[Submitted to ICLR 2026]** [WideSearch: Benchmarking Agentic Broad Info-Seeking](https://arxiv.org/abs/2508.07999) <br>
+- **[ICLR 2026]** [WideSearch: Benchmarking Agentic Broad Info-Seeking](https://arxiv.org/abs/2508.07999) <br>
   Ryan Wong\*, <strong>Jiawei Wang</strong>\*, Junjie Zhao, Li Chen, Yan Gao, Long Zhang, Xuan Zhou, Zuo Wang, Kai Xiang, Ge Zhang, Wenhao Huang, Yang Wang$^✉️$, Ke Wang$^✉️$ <br>
   [![](https://img.shields.io/github/stars/ByteDance-Seed/WideSearch?style=social&label=WideSearch+Stars)](https://github.com/ByteDance-Seed/WideSearch)[![](https://img.shields.io/badge/Project-Page-blue)](https://widesearch-seed.github.io/)
-- **[Submitted to ICLR 2026]** [MCPMark: Stress-Testing Comprehensive MCP Use](https://arxiv.org/abs/2509.24002) <br>
+- **[ICLR 2026]** [MCPMark: Stress-Testing Comprehensive MCP Use](https://arxiv.org/abs/2509.24002) <br>
   Zijian Wu, Xiangyan Liu, Xinyuan Zhang, Lingjun Chen, Fanqing Meng, Lingxiao Du, Yiran Zhao, Fanshi Zhang, Yaoqi Ye, <strong>Jiawei Wang</strong>, Zirui Wang, Jinjie Ni, Yufan Yang, Arvin Xu, Michael Qizhe Shieh <br>
   [![](https://img.shields.io/github/stars/eval-sys/mcpmark?style=social&label=mcpmark+Stars)](https://github.com/eval-sys/mcpmark)[![](https://img.shields.io/badge/Project-Page-blue)](https://mcpmark.ai/)
-- **[Submitted to ICASSP 2026]** [DoctorAgent-RL: A Multi-Agent Collaborative Reinforcement Learning System for Multi-Turn Clinical Dialogue](https://arxiv.org/abs/2505.19630) <br>
+- **[ICASSP 2026]** [DoctorAgent-RL: A Multi-Agent Collaborative Reinforcement Learning System for Multi-Turn Clinical Dialogue](https://arxiv.org/abs/2505.19630) <br>
   Yichun Feng\*, <strong>Jiawei Wang</strong>\*, Lu Zhou, Yixue Li$^✉️$ <br>
   [![](https://img.shields.io/github/stars/JarvisUSTC/DoctorAgent-RL?style=social&label=DoctorAgent-RL+Stars)](https://github.com/JarvisUSTC/DoctorAgent-RL)
 - **[ICCV 2025]** <font color="red">(CCF-A)</font> [Safeguarding Vision-Language Models: Mitigating Vulnerabilities to Gaussian Noise in Perturbation-based Attacks](https://arxiv.org/abs/2504.01308) <br>
@@ -73,3 +73,6 @@
 - IJDAR Reviewer (2024)
 - ACM MM Reviewer (2025)
 - AAAI Reviewer (2026)
+- ACM MM Reviewer (2026)
+- ICML Reviewer (2026)
+- NeurIPS Reviewer (2026)
