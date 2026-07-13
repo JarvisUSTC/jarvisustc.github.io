@@ -1,7 +1,7 @@
 # 🔥 News
 
 <ul>
-<li><b>2026.07</b>: I joined <b>SimpleAI</b> as Chief Scientist, leading the pretraining of embodied foundation models.</li>
+<li><b>2026.07</b>: I joined <a href="https://cloud.simpleai.tech/simple_world_lab/"><b>SimpleAI</b></a> as Chief Scientist, leading the pretraining of embodied foundation models.</li>
 <li><b>2026.06</b>: I received my Ph.D. degree in Engineering from USTC through the USTC-MSRA joint Ph.D. program.</li>
 <li><b>2026.05</b>: 🎉 We are thrilled to announce that EMPG has been accepted by ICML 2026! See you in Korea!</li>
 <li><b>2026.02</b>: 🔥 We release a blog about Experience-Driven Learning paradigm and share many interesting findings. 🚧 Please find all details in our <a href="https://www.notion.so/From-Amnesia-to-Mastery-How-Agents-Learn-Skills-In-Context-2ef968f937bc8068945fca6c69e659cf?source=copy_link"><b>notion blog</b></a>.</li>
