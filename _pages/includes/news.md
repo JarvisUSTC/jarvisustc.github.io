@@ -1,6 +1,8 @@
 # 🔥 News
 
 <ul>
+<li><b>2026.07</b>: I joined <b>SimpleAI</b> as Chief Scientist, leading the pretraining of embodied foundation models.</li>
+<li><b>2026.06</b>: I received my Ph.D. degree in Engineering from USTC through the USTC-MSRA joint Ph.D. program.</li>
 <li><b>2026.05</b>: 🎉 We are thrilled to announce that EMPG has been accepted by ICML 2026! See you in Korea!</li>
 <li><b>2026.02</b>: 🔥 We release a blog about Experience-Driven Learning paradigm and share many interesting findings. 🚧 Please find all details in our <a href="https://www.notion.so/From-Amnesia-to-Mastery-How-Agents-Learn-Skills-In-Context-2ef968f937bc8068945fca6c69e659cf?source=copy_link"><b>notion blog</b></a>.</li>
 <li><b>2025.12</b>: 🎉 We are thrilled to announce that <a href="https://widesearch-seed.github.io/"><b>WideSearch</b></a> has been selected as a key benchmark for evaluating agent capabilities in <b><a href="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf">Seed 1.8</a></b>. We are also honored to contribute to the <b>Seed 1.8 API</b> as core developers of the new <b><a href="https://www.volcengine.com/docs/82379/2123215?lang=zh">context management feature</a></b>.</li>

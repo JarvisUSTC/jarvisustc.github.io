@@ -23,9 +23,9 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Jiawei Wang"
   avatar           : "images/portrait_life.jpg"
-  bio              : "Joint Ph.D. @ USTC-MSRA, SGY (a.k.a. 少年班) at USTC"
+  bio              : "Chief Scientist @ SimpleAI, Ph.D. @ USTC-MSRA"
   location         : "Beijing, China"
-  employer         :
+  employer         : "SimpleAI"
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=VKT0Vg4AAAAJ"
   email            : "jarvisustc@gmail.com"
