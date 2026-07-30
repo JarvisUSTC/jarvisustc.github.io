@@ -1,6 +1,7 @@
 # 🔥 News
 
 <ul>
+<li><b>2026.07.29</b>: 🔥 We released <a href="https://arxiv.org/abs/2607.25895"><b>HiFi-UMI</b></a>, which ranked as the <b>#1 Paper of the Day</b> on Hugging Face Daily Papers! 📄 <a href="https://arxiv.org/abs/2607.25895"><b>Paper</b></a> | 🌐 <a href="https://cloud.simpleai.tech/simple-world-lab/hifi-umi/"><b>Project Page</b></a> | 🤗 <a href="https://huggingface.co/datasets/simple-world-lab/HiFi-UMI-2K"><b>Dataset</b></a> | 🔥 <a href="https://huggingface.co/papers/2607.25895"><b>Daily Paper</b></a></li>
 <li><b>2026.07</b>: I joined <a href="https://cloud.simpleai.tech/simple_world_lab/"><b>SimpleAI</b></a> as Chief Scientist, leading the pretraining of embodied foundation models.</li>
 <li><b>2026.06</b>: I received my Ph.D. degree in Engineering from USTC through the USTC-MSRA joint Ph.D. program.</li>
 <li><b>2026.05</b>: 🎉 We are thrilled to announce that EMPG has been accepted by ICML 2026! See you in Korea!</li>
