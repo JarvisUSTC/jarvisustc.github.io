@@ -8,7 +8,7 @@
   Yuteng Wei\*, Jinming Ma\*, <strong>Jiawei Wang</strong>\*<sup>†</sup>, Weitao Zhou\*<sup>†</sup>, Yushen Zuo, Ke Rui, Minglei Li<sup>†</sup>, Jinhao Zhang, Zhikang Pan, Xiang Wang, Haoran Jia, Huan Du, Zicheng Zeng, Jun Ma, Guiyu Qin, Di Zhang, Xiaofei Li <br>
   [![](https://img.shields.io/badge/Project-Page-blue)](https://cloud.simpleai.tech/simple-world-lab/hifi-umi/)[![](https://img.shields.io/badge/HuggingFace-Dataset-yellow)](https://huggingface.co/datasets/simple-world-lab/HiFi-UMI-2K)[![](https://img.shields.io/badge/HuggingFace-Daily_Paper-orange)](https://huggingface.co/papers/2607.25895)
 - **[arXiv 2026]** [Diagnosing Semantic Handoff Failures in Agent-Orchestrated Vision-Language-Action Skill Composition](https://arxiv.org/abs/2607.06256) <br>
-  Ke Rui, Yushen Zuo, <strong>Jiawei Wang</strong>, Haoran Jia, Jinming Ma, Weitao Zhou, Minglei Li
+  Ke Rui\*, Yushen Zuo\*, <strong>Jiawei Wang</strong>\*, Haoran Jia, Jinming Ma, Weitao Zhou, Minglei Li
 - **[arXiv 2026]** [SoftVTBench: A Safety-Aware Visuo-Tactile Benchmark for Physically Constrained Robotic Manipulation of Deformable Objects](https://arxiv.org/abs/2607.04234) <br>
   Bowen Jing, Mingxin Wang, Ruiyang Hao, Chenchen Ge, Hanwen Shen, Junjie He, Yang Cui, Yiming Hou, Weitao Zhou, <strong>Jiawei Wang</strong>, Minglei Li, Dandan Zhang, Ding Zhao, Houde Liu, Xiaofan Li, Si Liu, Ping Luo, Haibao Yu
 - **[arXiv 2026]** [Agentopia: Long-Term Life Simulation and Learning in Agent Societies](https://arxiv.org/abs/2606.07513) <br>
